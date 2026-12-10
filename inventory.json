@@ -1,7 +1,7 @@
 {
   "dealership": "Msa Ford Sales",
-  "generated_at": "2026-12-10T04:03:04",
-  "vehicle_count": 48,
+  "generated_at": "2026-12-10T10:23:46",
+  "vehicle_count": 55,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -147,19 +147,19 @@
     },
     {
       "name": "New2026FordBronco",
-      "vin": "1FMEE9BH5TLB46195",
+      "vin": "1FMDE7BH6TLA77257",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/4ce65ea509bd.html",
       "condition": "new"
     },
     {
       "name": "New2026FordF-150",
-      "vin": "1FTFW3L83TKE27452",
+      "vin": "1FTFW4L82TFB02256",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/0e51544692ea.html",
       "condition": "new"
     },
     {
       "name": "New2026FordMaverick",
-      "vin": "3FTTW8SA6TRA51037",
+      "vin": "3FTTW8NA6TRA48960",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/011a44557bf0.html",
       "condition": "new"
     },
@@ -180,7 +180,7 @@
       "vin": "1FMEE9BH2SLB21513",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/f708e839324d.html",
       "condition": "new",
-      "price": 72357.0,
+      "price": 71857.0,
       "price_currency": "CAD"
     },
     {
@@ -190,20 +190,16 @@
       "condition": "new"
     },
     {
-      "name": "New2025 Ford Escape ST-Line AWD- Heated seats , Heated steering wheel, Keyless entry",
-      "vin": "1FMCU9MN1SUA97339",
+      "name": "Search",
+      "vin": "1FMCU0E1XSUA96231",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/5c1cec2217be.html",
-      "condition": "new",
-      "price": 35394.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "New2025 Ford F-150 Platinum 4WD- Super Crew- 5.5 Foot Box- Heated and Cooled Seats",
-      "vin": "1FTFW7LD3SFC37355",
+      "name": "Search",
+      "vin": "1FTEW1KP8SKE63970",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/cedd5243d03a.html",
-      "condition": "new",
-      "price": 99340.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "New2025 Ford F-150 XL SuperCrew 2.7L V6 Ecoboost",
@@ -219,6 +215,14 @@
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/24168db05da4.html",
       "condition": "new",
       "price": 59135.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Bronco Badlands 4x4 4 Door - Sasquatch Pkg. - Black Appearance Pkg. - Heavy Duty Steel Bumper w/ Bash Plates",
+      "vin": "1FMEE9BP0TLA43855",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/0c00b7209ffd.html",
+      "condition": "new",
+      "price": 80474.0,
       "price_currency": "CAD"
     },
     {
@@ -274,6 +278,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026 Ford Explorer Platinum 4WD - Heated 2nd row Captain's Chairs - 360 Camera - Panoramic Fixed-Glass Roof",
+      "vin": "1FMUK8HH1TGB36178",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/da4f72933e41.html",
+      "condition": "new",
+      "price": 59103.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Search",
       "vin": "1FTFW3L85TKD37543",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/464e13b81119.html",
@@ -285,6 +297,38 @@
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/776a27ba613d.html",
       "condition": "new",
       "price": 50099.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Mustang Dark Horse Premium Coupe - 5.0L V8 - Tech Package - Car Cover",
+      "vin": "1FA6P8R0XT5502485",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/64074f2f2cd5.html",
+      "condition": "new",
+      "price": 87563.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Ranger XLT 4WD SuperCrew 5' Box - Sport + Advanced Towing and Tech Pkg. - Pro Power Onboard",
+      "vin": "1FTER4HP4TLE08265",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/c0dbc520c49d.html",
+      "condition": "new",
+      "price": 53011.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Super Duty F-350 DRW Platinum  4WD Crew Cab 8' Box Dually - FX4 Pkg. - Power Running Boards - Pro Power Onboard",
+      "vin": "1FT8W3DM7TEE24105",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/2530686f3e73.html",
+      "condition": "new",
+      "price": 119408.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Super Duty F-350 DRW Platinum 4WD Crew Cab 8' Box Dually - Power Running Boards - Pro Power Onboard",
+      "vin": "1FT8W3DM7TEE25206",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/96efc1cc6918.html",
+      "condition": "new",
+      "price": 119408.0,
       "price_currency": "CAD"
     },
     {
@@ -328,19 +372,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Ford Super Duty F-350 SRW XLT 4x4 - 6.7L Diesel V8 - Crew Cab - 8' Box",
-      "vin": "1FT8W3BT7TED76132",
+      "name": "Search",
+      "vin": "1FT8W3BT3TEC19875",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/abb9cbb48fd9.html",
-      "condition": "new",
-      "price": 83935.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "New2026 Ford Super Duty F-350 SRW LARIAT 4x4 - 6.7L Diesel V8 - SuperCrew - Ultimate + Chrome + FX4 Pkg. - 6.75' Box",
       "vin": "1FT8W3BT6TED85954",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/cfd42e7a6915.html",
       "condition": "new",
-      "price": 107162.0,
+      "price": 104702.0,
       "price_currency": "CAD"
     },
     {
@@ -348,7 +390,7 @@
       "vin": "1FT8W3BT0TED85707",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/e1d19d2b2169.html",
       "condition": "new",
-      "price": 107162.0,
+      "price": 104702.0,
       "price_currency": "CAD"
     },
     {
@@ -363,6 +405,14 @@
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/266c63de72e1.html",
       "condition": "new",
       "price": 84191.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Ford Super Duty F-350 SRW LARIAT 4WD Crew Cab 6.75' Box - FX4 + Chrome Package + Power Moonroof",
+      "vin": "1FT8W3BT7TED87518",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/new/32d2457b94c3.html",
+      "condition": "new",
+      "price": 98467.0,
       "price_currency": "CAD"
     }
   ]
