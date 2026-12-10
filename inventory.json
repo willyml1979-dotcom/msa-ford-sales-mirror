@@ -1,24 +1,30 @@
 {
   "dealership": "Msa Ford Sales",
-  "generated_at": "2026-11-18T17:49:34",
-  "vehicle_count": 47,
+  "generated_at": "2026-12-10T04:03:04",
+  "vehicle_count": 48,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2017 Ram 1500 Limited 4WD Crew Cab",
-      "vin": "1C6RR7PT9HS762689",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/fb85416f9b24.html",
+      "name": "Used2014 Ford F-150 Lariat",
+      "vin": "1FTFW1ET5EKE41913",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2a98c3ae3529.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2018 Ford F-150 Lariat 4WD SuperCrew 5.5' Box",
+      "vin": "1FTFW1EG1JKF10397",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/82822270f96b.html",
       "condition": "used",
-      "price": 32950.0,
+      "price": 34980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2019 Ford Transit Connect Van XLT w/Dual Sliding Doors",
-      "vin": "NM0LS7T27K1424279",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/abd745018049.html",
+      "name": "Used2019 Bentley Bentayga V8",
+      "vin": "SJAAM2ZV6KC026947",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2c1912bfb0d8.html",
       "condition": "used",
-      "price": 25850.0,
+      "price": 89900.0,
       "price_currency": "CAD"
     },
     {
@@ -30,14 +36,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2022 Ford Bronco Outer Banks 4X4 2.7L Ecoboost V6",
-      "vin": "1FMEE5BP5NLA74398",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2817a92c5682.html",
-      "condition": "used",
-      "price": 45980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Used2023 Ford Explorer Timberline 4WD",
       "vin": "1FMSK8JH7PGA43477",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/e85a5838e347.html",
@@ -46,11 +44,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2023 Ford F-150 Lariat 4WD SuperCrew 5.5' Box - FX4 Package - B&O 18 Speaker Surround Sound",
-      "vin": "1FTEW1EP4PKE88867",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/c300413d80e9.html",
+      "name": "Used2023 Ford F-150 Lightning LARIAT",
+      "vin": "1FTVW1EVXPWG09859",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/7eeb2b87f5bf.html",
       "condition": "used",
-      "price": 55980.0,
+      "price": 62980.0,
       "price_currency": "CAD"
     },
     {
@@ -58,7 +56,7 @@
       "vin": "5LM5J7XC1PGL01169",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/22fc3b6ccc9f.html",
       "condition": "used",
-      "price": 49900.0,
+      "price": 45900.0,
       "price_currency": "CAD"
     },
     {
@@ -66,7 +64,23 @@
       "vin": "3VV8B7AX2PM045273",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/7ca251a95f64.html",
       "condition": "used",
-      "price": 28980.0,
+      "price": 26900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2024 Chevrolet Trax ACTIV FWD",
+      "vin": "KL77LKE23RC190283",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/7927da67f0b9.html",
+      "condition": "used",
+      "price": 24980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2024 Ford Bronco Sport Big Bend AWD - Class II Hitch - Full Size Spare",
+      "vin": "3FMCR9B67RRF63743",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/5907aa06f463.html",
+      "condition": "used",
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -78,19 +92,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2024 Ford Maverick XLT AWD SuperCrew",
-      "vin": "3FTTW8J97RRA51385",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2757c76b0b3d.html",
+      "name": "Used2024 Jeep Wrangler 4xe Sahara 4 Door 4x4",
+      "vin": "1C4RJXP69RW112328",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/e3bf0bcc43fb.html",
       "condition": "used",
-      "price": 34980.0,
+      "price": 39980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2025 Ford F-150 Lightning Flash 4WD SuperCrew 5.5' Box",
-      "vin": "1FT6W3LU3SWG12721",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/fa7084257782.html",
+      "name": "Used2025 Ford F-150 Lightning XLT",
+      "vin": "1FTVW3LK0SWG18227",
+      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2ccef352f3fd.html",
       "condition": "used",
-      "price": 79980.0,
+      "price": 62980.0,
       "price_currency": "CAD"
     },
     {
@@ -114,15 +128,7 @@
       "vin": "WMZ23GA08S7T15243",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/e17617706050.html",
       "condition": "used",
-      "price": 36680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2026 Ford F-150 Tremor  4WD SuperCrew 5.5' Box - Pro Access Tailgate - Mobile Office",
-      "vin": "1FTFW4L84TFA44828",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/9f20a32e4bcf.html",
-      "condition": "used",
-      "price": 89900.0,
+      "price": 35999.0,
       "price_currency": "CAD"
     },
     {
