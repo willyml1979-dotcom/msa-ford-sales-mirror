@@ -1,16 +1,10 @@
 {
   "dealership": "Msa Ford Sales",
-  "generated_at": "2026-12-10T10:23:46",
-  "vehicle_count": 55,
+  "generated_at": "2026-12-11T01:11:14",
+  "vehicle_count": 54,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Used2014 Ford F-150 Lariat",
-      "vin": "1FTFW1ET5EKE41913",
-      "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2a98c3ae3529.html",
-      "condition": "used"
-    },
     {
       "name": "Used2018 Ford F-150 Lariat 4WD SuperCrew 5.5' Box",
       "vin": "1FTFW1EG1JKF10397",
@@ -20,7 +14,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2019 Bentley Bentayga V8",
+      "name": "Used2019 Bentley Bentayga V8 AWD",
       "vin": "SJAAM2ZV6KC026947",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/2c1912bfb0d8.html",
       "condition": "used",
@@ -68,7 +62,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2024 Chevrolet Trax ACTIV FWD",
+      "name": "Used2024 Chevrolet Trax ACTIV FWD - 1.2L Ecotec Turbo",
       "vin": "KL77LKE23RC190283",
       "url": "https://willyml1979-dotcom.github.io/msa-ford-sales-mirror/used/7927da67f0b9.html",
       "condition": "used",
